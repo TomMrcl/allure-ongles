@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-primary-900 font-body;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold leading-tight;
+    letter-spacing: -0.02em;
+  }
+
+  h1 {
+    @apply text-4xl md:text-6xl;
+    letter-spacing: -0.03em;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl;
+    letter-spacing: -0.02em;
+  }
+
+  h3 {
+    @apply text-2xl md:text-3xl;
+    letter-spacing: -0.01em;
+  }
+
+  button {
+    @apply transition-all duration-200 ease-out;
+  }
+
+  input, select, textarea {
+    @apply transition-all duration-200 ease-out;
+  }
+
+  a {
+    @apply transition-colors duration-200 ease-out;
+  }
+}
+
+@layer components {
+  .section-header {
+    @apply font-display text-5xl md:text-6xl font-bold text-primary-900 mb-4;
+    letter-spacing: -0.03em;
+  }
+
+  .section-subtitle {
+    @apply text-lg md:text-xl text-primary-700 font-light;
+    letter-spacing: -0.01em;
+  }
+
+  .btn-primary {
+    @apply px-6 md:px-8 py-3 md:py-4 bg-accent-600 text-white rounded-lg font-semibold shadow-md hover:shadow-lg hover:bg-accent-700 active:scale-95 transition-all duration-200 ease-out;
+  }
+
+  .btn-secondary {
+    @apply px-6 md:px-8 py-3 md:py-4 bg-primary-100 text-primary-900 rounded-lg font-semibold hover:bg-primary-200 transition-all duration-200 ease-out;
+  }
+
+  .card {
+    @apply bg-white rounded-lg border border-primary-100/50 shadow-sm hover:shadow-md transition-all duration-300 ease-out;
+  }
+
+  .card-lifted {
+    @apply bg-white rounded-lg border border-primary-100/30 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 ease-out;
+  }
+}
